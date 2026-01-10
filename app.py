@@ -45,7 +45,7 @@ def initialize_models():
     embedding_model = get_embedding_model()
     
     print("Initializing Gemini model...")
-    llm = get_llm_model(api_key="AIzaSyBpuhtBJgntwTSCIZtudDanWr8pRvBSSCI")
+    llm = get_llm_model(api_key="googleapikey")
     
     print("All models loaded successfully!")
 
